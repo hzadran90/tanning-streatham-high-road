@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Session | Tanning @ Streatham High Road</title>
+<meta name="description" content="Request a sunbed session at Tanning @ Streatham High Road. Choose a stand-up or lay-down bed, a day and a time.">
+<link rel="canonical" href="https://tanning-streatham-high-road.netlify.app/book">
+<meta name="theme-color" content="#1d1713">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book a Session | Tanning @ Streatham High Road">
+<meta property="og:description" content="Request a sunbed session at Tanning @ Streatham High Road. Choose a stand-up or lay-down bed, a day and a time.">
+<meta property="og:image" content="https://tanning-streatham-high-road.netlify.app/assets/img/og.jpg">
+<meta property="og:locale" content="en_GB">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/core.css">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="page-book">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="index.html" aria-label="Tanning @ Streatham High Road, home"><span class="logo"><span class="logo-top">Tanning</span><span class="logo-at">@</span><span class="logo-bottom">Streatham High Road</span></span></a>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="sunbeds.html">Sunbeds</a></li><li><a href="safety.html">Skin &amp; safety</a></li><li><a href="visit.html">Visit</a></li></ul>
+      <div class="nav-extra"><p class="status" data-status><span class="status-dot" aria-hidden="true"></span><span class="status-label">Opening hours</span> <span class="status-detail"></span></p></div>
+    </nav>
+    <div class="header-actions">
+      
+      <a class="btn btn-primary btn-sm" href="book.html">Book a session</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="sr">Menu</span><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Book a session</span>
+    <h1>Pick your bed and your time.</h1>
+    <p class="lead">Send us a request and we will confirm it by text or email. Walk-ins are welcome whenever we are open.</p>
+  </div>
+</section>
+<section class="section-tight">
+  <div class="container book-grid">
+    <div class="book-form-wrap">
+      <form class="form" name="tanning-booking" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" data-slots data-step="15" data-lead="15" data-days="21">
+        <input type="hidden" name="form-name" value="tanning-booking">
+        <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+
+        <fieldset class="field">
+          <legend>Bed</legend>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="bed" value="Stand-up" required checked><span><b>Stand-up</b><small>Even, all-round colour</small></span></label>
+            <label class="choice"><input type="radio" name="bed" value="Lay-down"><span><b>Lay-down</b><small>Relax in a private room</small></span></label>
+            <label class="choice"><input type="radio" name="bed" value="No preference"><span><b>No preference</b><small>Whichever is free</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Is this your first visit?</legend>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="first_visit" value="Yes" required><span><b>Yes, first time</b><small>We'll go through a quick skin check</small></span></label>
+            <label class="choice"><input type="radio" name="first_visit" value="No"><span><b>No, I've been before</b><small>Welcome back</small></span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <span id="day-label">Day</span>
+          <div class="day-strip" data-slot-days role="group" aria-labelledby="day-label"></div>
+          <label class="sr" for="b-date">Date</label>
+          <input class="sr" type="date" id="b-date" name="date" data-slot-date required>
+        </div>
+        <label class="field"><span>Time</span>
+          <select name="time" data-slot-time required><option value="">Choose a day first</option></select>
+          <small data-slot-note></small>
+        </label>
+
+        <div class="form-row">
+          <label class="field"><span>Name</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>Mobile</span><input type="tel" name="phone" autocomplete="tel" required></label>
+        </div>
+        <label class="field"><span>Email <small>(optional)</small></span><input type="email" name="email" autocomplete="email"></label>
+        <label class="field"><span>Notes <small>(optional)</small></span><textarea name="notes" placeholder="Anything we should know"></textarea></label>
+        <label class="check"><input type="checkbox" name="age_confirm" value="18 or over" required><span>I confirm I am 18 or over and understand photo ID may be requested.</span></label>
+        <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree to the salon using these details to reply to my booking. See the <a href="privacy.html">privacy notice</a>.</span></label>
+        <p class="form-error" hidden>Sorry, that didn't send. Please try again, or just walk in during opening hours.</p>
+        <button class="btn btn-primary" type="submit">Request this session</button>
+      </form>
+      <div class="form-done" tabindex="-1" hidden>
+        <h3>Thank you, request received.</h3>
+        <p class="muted">We will confirm your session by text or email. Remember to bring photo ID if you look under 25.</p>
+      </div>
+    </div>
+    <aside class="book-aside">
+      <div class="aside-card">
+        <p class="status" data-status><span class="status-dot" aria-hidden="true"></span><span class="status-label">Opening hours</span> <span class="status-detail"></span></p>
+        <ul class="hours-compact" data-hours-compact></ul>
+        <hr>
+        <p class="small">Leave at least 48 hours between sessions, and remove make-up and perfume before you tan.</p>
+        <a class="text-link small" href="safety.html">Skin and safety guide</a>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="index.html"><span class="logo"><span class="logo-top">Tanning</span><span class="logo-at">@</span><span class="logo-bottom">Streatham High Road</span></span></a>
+      <p>A friendly, independent sunbed salon on Streatham High Road. Clean beds, regular lamp changes and staff who will set the right session for your skin.</p>
+    </div>
+    <div>
+      <h2 class="footer-h">Visit</h2>
+      <address>560 Streatham High Road, London<br>SW16 3QG</address>
+      <p>Walk-ins welcome during opening hours</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Tanning+%40+Streatham+High+Road+560+Streatham+High+Rd+London+SW16+3QG" target="_blank" rel="noopener">Get directions</a></p>
+    </div>
+    <div>
+      <h2 class="footer-h">Opening hours</h2>
+      <ul class="hours-compact" data-hours-compact></ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Pages</h2>
+      <ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="sunbeds.html">Sunbeds</a></li><li><a href="safety.html">Skin &amp; safety</a></li><li><a href="visit.html">Visit</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </div>
+  </div>
+  <div class="container footer-base">
+    <p>&copy; <span data-year></span> Tanning @ Streatham High Road. 560 Streatham High Road, London, SW16 3QG.</p>
+    <p>Sunbeds are for adults only. Under the Sunbeds (Regulation) Act 2010, nobody under 18 may use them. ID may be requested.</p>
+  </div>
+</footer>
+<script src="assets/js/site-data.js"></script>
+<script src="assets/js/core.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

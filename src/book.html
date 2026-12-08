@@ -1,0 +1,75 @@
+<!--title: Book a Session-->
+<!--desc: Request a sunbed session at Tanning @ Streatham High Road. Choose a stand-up or lay-down bed, a day and a time.-->
+<!--HEADER-->
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Book a session</span>
+    <h1>Pick your bed and your time.</h1>
+    <p class="lead">Send us a request and we will confirm it by text or email. Walk-ins are welcome whenever we are open.</p>
+  </div>
+</section>
+<section class="section-tight">
+  <div class="container book-grid">
+    <div class="book-form-wrap">
+      <form class="form" name="tanning-booking" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" data-slots data-step="15" data-lead="15" data-days="21">
+        <input type="hidden" name="form-name" value="tanning-booking">
+        <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+
+        <fieldset class="field">
+          <legend>Bed</legend>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="bed" value="Stand-up" required checked><span><b>Stand-up</b><small>Even, all-round colour</small></span></label>
+            <label class="choice"><input type="radio" name="bed" value="Lay-down"><span><b>Lay-down</b><small>Relax in a private room</small></span></label>
+            <label class="choice"><input type="radio" name="bed" value="No preference"><span><b>No preference</b><small>Whichever is free</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Is this your first visit?</legend>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="first_visit" value="Yes" required><span><b>Yes, first time</b><small>We'll go through a quick skin check</small></span></label>
+            <label class="choice"><input type="radio" name="first_visit" value="No"><span><b>No, I've been before</b><small>Welcome back</small></span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <span id="day-label">Day</span>
+          <div class="day-strip" data-slot-days role="group" aria-labelledby="day-label"></div>
+          <label class="sr" for="b-date">Date</label>
+          <input class="sr" type="date" id="b-date" name="date" data-slot-date required>
+        </div>
+        <label class="field"><span>Time</span>
+          <select name="time" data-slot-time required><option value="">Choose a day first</option></select>
+          <small data-slot-note></small>
+        </label>
+
+        <div class="form-row">
+          <label class="field"><span>Name</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>Mobile</span><input type="tel" name="phone" autocomplete="tel" required></label>
+        </div>
+        <label class="field"><span>Email <small>(optional)</small></span><input type="email" name="email" autocomplete="email"></label>
+        <label class="field"><span>Notes <small>(optional)</small></span><textarea name="notes" placeholder="Anything we should know"></textarea></label>
+        <label class="check"><input type="checkbox" name="age_confirm" value="18 or over" required><span>I confirm I am 18 or over and understand photo ID may be requested.</span></label>
+        <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree to the salon using these details to reply to my booking. See the <a href="privacy.html">privacy notice</a>.</span></label>
+        <p class="form-error" hidden>Sorry, that didn't send. Please try again, or just walk in during opening hours.</p>
+        <button class="btn btn-primary" type="submit">Request this session</button>
+      </form>
+      <div class="form-done" tabindex="-1" hidden>
+        <h3>Thank you, request received.</h3>
+        <p class="muted">We will confirm your session by text or email. Remember to bring photo ID if you look under 25.</p>
+      </div>
+    </div>
+    <aside class="book-aside">
+      <div class="aside-card">
+        <!--STATUS-->
+        <ul class="hours-compact" data-hours-compact></ul>
+        <hr>
+        <p class="small">Leave at least 48 hours between sessions, and remove make-up and perfume before you tan.</p>
+        <a class="text-link small" href="safety.html">Skin and safety guide</a>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<!--FOOTER-->
